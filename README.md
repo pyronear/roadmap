@@ -1,6 +1,6 @@
 # Pyronear roadmap 2026-2027
 
-This repository holds the **epics** of the Pyronear roadmap. Each epic is an issue; its sub-issues live in the repository where the work happens (`pyro-engine`, `pyro-api`, `new-pyro-platform`, `vision-rd`, `pi-manager-template`, ...). The whole roadmap is followed in the GitHub project **Roadmap 26-27**.
+This repository holds the **epics** of the Pyronear roadmap. Each epic is an issue; its sub-issues live in the repository where the work happens (`pyro-engine`, `pyro-api`, `pyro-platform`, `vision-rd`, `pi-manager-template`, ...). The whole roadmap is followed in the GitHub project **Roadmap 26-27**.
 
 ## The five axes
 
